@@ -1,0 +1,888 @@
+
+
+
+
+
+
+@media only screen and (max-width: 1199px) {
+    .border-spot {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+    
+    .events-list-sec .events-list-box .listing-box {
+        width: 31%;
+    }
+
+    .events-list-sec .events-list-box .left-box {
+        width: 28%;
+    }
+
+
+}
+
+
+
+@media only screen and (max-width: 992px) {
+
+.psot-upload-box .progreesbar-country .country-box {
+    width: 48%;
+}
+
+.p-32 {
+    padding: 15px;
+}
+
+.p-24 {
+    padding: 15px;
+    border-radius: 24px;
+}
+
+
+.details-icons-box {
+    width: calc(20% - 20px);
+    margin: 10px 10px 30px;
+}
+
+.details-yet-sec h3 {
+    font-size: 24px;
+}
+
+.media-com-sec .media-img {
+    width: calc(20% - 4px);
+    margin: 2px;
+}
+
+
+
+/******chat massage css********/
+
+.chat-sidebar-body .scrollbar-scroll {
+    height: calc(100vh - 142px);
+}
+
+.message-com-sec .chat-admin-box {
+    transform: translateX(-120%);
+    position: absolute;
+    left: -20px;
+    top: -163px;
+    z-index: 0;
+    border-radius: 0;
+    height: 100vh;
+    width: 320px;
+    transition: all 0.5s ease;
+}
+
+.message-com-sec .chat-details-box {
+    width: 100%;
+}
+
+.massage-sec.chat-open .chat-admin-box {
+    transform: translateX(0);
+}
+
+.massage-sec.chat-open .chat-overlay {
+    position: absolute;
+    background: rgb(0 0 0 / 48%);
+    width: 100%;
+    height: 100vh;
+    z-index: 1;
+    top: -83px;
+    right: 0;
+}
+
+.message-com-sec .chat-details-box .card-chat-body .scrollbar-box {
+    height: calc(100vh - 400px);
+}
+
+
+/******************************/
+
+
+
+.events-list-sec .events-list-box .left-box {
+    width: 49%;
+}
+
+.events-list-sec .events-list-box .listing-box {
+    width: 49%;
+}
+
+.events-list-sec .listing-box ul {
+    justify-content: end;
+}
+
+.events-list-sec .enclava-text {
+    width: 49%;
+    margin-top: 10px;
+}
+
+.events-list-sec .events-btn {
+    width: 49%;
+    margin-top: 10px;
+}
+
+.top-create-sec h2 {
+    font-size: 18px;
+}
+
+.top-create-sec .right-text-box p {
+    font-size: 15px;
+}
+
+.top-create-sec .right-text-box  .img-box img {
+    width: 28px;
+    height: 28px;
+}
+
+
+
+
+/*************new massage css**********/
+
+
+
+.message-com-sec .chat-admin-box {
+    transform: initial;
+    position: static;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    height: calc(100vh - 83px);
+}
+
+.px-40:has(.massage-sec) {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.massage-sec.chat-open .message-com-sec .chat-details-box {
+        z-index: 1;
+        position: absolute;
+        padding: 0;
+        height: 100vh;
+        top: -84px;
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none !important;
+        display: block;
+    }
+
+.message-com-sec .chat-details-box {
+    display: none;
+}
+
+.message-com-sec .chat-details-box .card-chat.mobile-chat-change {
+    padding: 0;
+}
+
+.message-com-sec {
+    margin: 0;
+}
+
+.chat-sidebar-body .scrollbar-scroll {
+        height: calc(100vh - 224px);
+    }
+
+
+.message-com-sec .chat-details-box .card-chat-body .scrollbar-box {
+    height: calc(100vh - 285px);
+}
+
+
+
+.chat-details-box .chat-head-box.chat-head-top-sec {
+    border-bottom: 1px solid #d1d1d1;
+    background: var(--bg-gray);
+    padding: 20px;
+}
+
+.chat-details-box .chat-head-box.chat-head-top-sec button.back-btn {
+    line-height: 0;
+    background: var(--background) !important;
+    padding: 10px !important;
+    border-radius: 5px !important;
+    box-shadow: 1px 6px 12px #52307f0f !important;
+}
+
+.chat-details-box .chat-head-box.chat-head-top-sec h3 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: .2px;
+}
+
+
+
+
+.tabs-extra-link {
+    right: 37px;
+}
+
+
+.vechicle-tabs-sec .card-tabs-item .text h6 {
+    font-size: 13px;
+}
+
+}
+
+@media only screen and (max-width: 767px) {
+    .story-details-sec .img-bottom-box .radio-checkbox-box {
+        width: 46%;
+    }
+
+    .popular-cities-sec ul li {
+    width: 48%;
+}
+
+.popular-cities-sec ul li .btn.btn-arrow-box {
+    position: relative;
+    font-size: 12px;
+    padding: 8px 6px;
+}
+
+.popular-cities-sec ul li .btn.btn-arrow-box svg {
+    position: absolute;
+    top: -7px;
+    right: 0;
+    background: var(--background);
+    border-radius: 100px;
+    padding: 3px;
+    width: 20px;
+    height: 20px;
+    box-shadow: 0 0 2px rgb(0 0 0 / 35%);
+}
+
+
+.send-request-massage .modal-content {
+    padding: 25px 15px;
+}
+
+
+
+
+.replying-comment-modal .modal-dialog .left-gallery {
+    width: 100%;
+}
+
+.replying-comment-modal .modal-dialog .right-details {
+    width: 100%;
+}
+
+.replying-comment-modal .modal-dialog .right-details .details-replying-box {
+    padding: 15px;
+}
+
+.replying-comment-modal .modal-dialog .communities-list {
+    padding: 20px 14px;
+}
+
+.replying-comment-modal .modal-dialog {
+    padding: 0;
+}
+
+
+.discussion-menu-tabs-sec {
+    margin-top: 0;
+}
+
+ul.listing-items-icons li {
+    font-size: 12px;
+}
+
+.common-modal-sec h2 {
+    font-size: 20px;
+}
+
+.common-modal-sec p {
+    font-size: 14px;
+}
+
+
+.upload-gallery-box .upload-main-box .upload-img-box {
+    min-height: 100px;
+    font-size: 13px;
+    line-height: 120%;
+}
+
+.upload-gallery-box .upload-main-box .upload-box img {
+    height: 100px;
+}
+
+.upload-gallery-box .upload-main-box .upload-box button {
+    width: 25px !important;
+    height: 25px !important;
+}
+
+.upload-gallery-box .upload-main-box .upload-box button svg {
+    width: 25px;
+    height: 25px;
+}
+
+
+
+
+
+
+
+
+.min-w-320 {
+    min-width: 310px;
+}
+
+.img-gallery-upload-box .inner-img-box .left-img-box {
+    width: 100%;
+    margin: 0 0 8px;
+}
+
+.img-gallery-upload-box .inner-img-box .right-img-box .top-img {
+    width: calc(50% - 4px);
+    margin-right: 4px;
+}
+
+.img-gallery-upload-box .inner-img-box .right-img-box {
+    width: 100%;
+}
+
+.img-gallery-upload-box .inner-img-box .right-img-box .bottom-img {
+    width: calc(50% - 4px);
+    margin-left: 4px;
+}
+
+
+.psot-upload-box .progreesbar-country .country-box {
+    width: 100%;
+}
+
+
+.psot-upload-box .content-box-inner-box.box-card {
+    padding: 8px;
+}
+
+
+.top-going.box-card.full-box-top-img .bg-img img, .going-live-sec .top-going.box-card.full-box-top-img .video-on-top .bg-img img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.top-going.box-card.full-box-top-img .link-massage-box .btn.btn-grey {
+    padding: 2px 6px;
+}
+
+
+
+.banner-bg-box {
+    height: 160px;
+}
+
+.details-yet-sec .topItems-box .logo-box {
+    width: 75px;
+    height: 75px;
+}
+
+.details-yet-sec .topItems-box .logo-box img {
+    width: 58px;
+    height: 58px;
+}
+
+.details-yet-sec h3 {
+    font-size: 20px;
+    line-height: 100%;
+}
+
+.details-yet-sec {
+    margin-top: -7px;
+}
+
+.details-icons-box {
+    width: calc(50% - 20px);
+}
+
+
+.details-icons-list .inner-details-icons {
+    justify-content: center;
+}
+
+.welcome-sec .text-box {
+    max-width: 200px;
+    bottom: -19px;
+}
+
+.box-card.welcome-sec {
+    padding-bottom: 50px;
+}
+
+
+.card-box-items .txet-box-bottom ul li {
+    font-size: 13px;
+}
+
+.inner-recent-events .recent-box ul li {
+    font-size: 14px;
+    line-height: 100%;
+}
+
+.media-com-sec .media-img {
+    width: calc(33.33% - 4px);
+}
+
+.media-com-sec .media-img img {
+    height: 100%;
+    max-height: 140px;
+}
+
+
+/***chat massage*******/
+
+.message-com-sec .chat-details-box .card-chat-header h6 {
+    font-size: 20px;
+}
+
+.message-com-sec .chat-details-box .card-chat-header .avatar {
+    width: 40px;
+    height: 40px;
+}
+
+.message-com-sec .chat-details-box .card-chat-body {
+    font-size: 14px;
+}
+
+.message-com-sec .chat-details-box textarea.form-control {
+    padding: 10px 40px !important;
+}
+
+.btn-fill-upload {
+    width: 18px;
+    height: 18px;
+    top: 14px;
+}
+
+.box-attachment.btn-fill-upload {
+    width: 14px;
+    height: 14px;
+}
+
+/**************/
+
+
+
+.calendat-text-date {
+    height: 56px !important;
+}
+
+
+
+.social-network-sec .social-network .book-details-bottom .left-booking {width: 100%;}
+
+.book-details-bottom {
+    margin-bottom: 20px;
+}
+
+.social-network-sec .social-network h2 {
+    font-size: 24px;
+    margin-top: 14px;
+}
+
+.banner-bg-box.events-banner-bg-box {
+    height: auto !important;
+}
+
+.bottom-banner-icons-sec .purple-txet-btn {
+    font-size: 12px;
+    padding: 7px;
+}
+
+.bottom-banner-icons-sec .green-txet-btn {
+    padding: 7px;
+}
+
+.banner-bg-box.events-banner-bg-box .logo-box {
+    width: 124px;
+}
+
+
+
+
+
+.select-update-modal .select-no-modal-box .txet-box .add-remove-btn {
+    width: 106px;
+}
+
+.select-update-modal .select-no-modal-box .txet-box .text-right-box {
+    width: 206px;
+}
+
+.select-update-modal .select-no-modal-box .txet-box .add-remove-btn {
+    width: 106px;
+}
+
+
+
+.spot-booking-sec ul li .border-spot {width: 100%;}
+
+.spot-booking-sec ul li {
+    width: 13%;
+}
+
+.area-selection-sec ul li span {
+    font-size: 12px;
+}
+
+
+.payment-confirm-modal.modal-pricing-stay .card-box {
+    padding: 12px;
+}
+
+.payment-confirm-modal.modal-pricing-stay .confirm-table-details .right-box.text-start {
+    width: 100% !important;
+}
+
+.payment-confirm-modal.modal-pricing-stay  button.btn.btn-btn {
+    width: 100%;
+}
+
+.top-fixed-box.bottom-arrow-bar-code ul.listing-btn {
+    padding: 0 !important;
+}
+
+.top-fixed-box.bottom-arrow-bar-code ul.listing-btn li:last-child {
+    display: none;
+}
+
+.rvc-box-main {
+    flex-direction: column-reverse;
+}
+
+.social-network-sec .social-network .book-details-bottom.width-btn-change .left-booking {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+
+.width-btn-change .btn.btn-grey {
+    padding: 10px 11px;
+    font-size: 14px;
+}
+
+
+.review-complete-sec .rvc-sec {
+    flex-direction: column-reverse;
+}
+
+
+
+
+
+/*********************/
+
+.events-list-sec .events-list-box {
+    position: relative;
+}
+
+.top-create-sec .right-text-box .box-card.p-16 {
+    padding: 9px;
+    width: 48.7%;
+}
+
+.top-create-sec .right-text-box .box-card.p-16:last-child {
+    width: 100%;
+}
+
+.top-create-sec .right-text-box {
+    width: 100%;
+}
+
+.events-list-sec .events-list-box .left-box {
+    width: 100%;
+    padding-right: 92px;
+}
+
+.events-list-sec .events-list-box .listing-box {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.events-list-sec .enclava-text {
+    width: 100%;
+}
+
+.events-list-sec .events-btn {
+    width: 100%;
+    position: absolute;
+    top: 8px;
+    right: 2px;
+}
+
+.events-list-sec .listing-box ul {
+    justify-content: left;
+}
+
+
+
+.basic-info-sec.form-box-sec .height-full {
+    min-height: 135px;
+}
+
+
+
+.card-box-item-suggest .banner-bg-box {
+    background-size: cover;
+    background-position: center;
+}
+
+.card-box-upload-box.card-box-items.new-cardbox-item .txet-box-bottom .tp-heading-img-top {
+    margin: 0;
+    padding-bottom: 0;
+}
+
+.card-box-upload-box.card-box-items.new-cardbox-item .tp-heading-img-top h3 {
+    font-size: 20px;
+}
+
+.massage-box h6 {
+    font-size: 16px;
+    margin: 0 0 5px;
+}
+
+.massage-box p {
+    font-size: 14px;
+}
+
+.btn.btb-white.btn-border {
+    padding: 8px 10px;
+}
+
+
+.floor-plan-box .form-left-box .top-head-box .floor-box-right {
+    width: 100%;
+}
+
+.floor-plan-box .form-left-box .top-head-box .floor-box-right ul {
+    width: 100%;
+    justify-content: space-between;
+}
+
+
+.btn-text-dark:hover {
+    color: var(--text-heading) !important;
+}
+.form-left-box.chat-card-box-sec .floor-box-left {
+    width: calc(100% - 85px);
+}
+
+.form-left-box.chat-card-box-sec  .floor-box-right {
+    width: 77px !important;
+}
+
+.form-left-box.chat-card-box-sec .floor-box-right ul {
+    gap: 0 !important;
+    justify-content: end !important;
+}
+
+.form-left-box.chat-card-box-sec .floor-box-right ul li.chat-price-box {
+    min-width: auto !important;
+}
+
+
+.box-card.Explore-card .imgbox {
+    width: 120px !important;
+}
+
+.box-card.Explore-card .textbox {
+    width: calc(100% - 120px);
+}
+
+ .btn-mobile-full {
+    width: 100%;
+ }
+
+
+ .right-filter button.btn.btn-pink-btn {
+    font-size: 0;
+    padding: 10px;
+    gap: 0 !important;
+}
+
+
+.classify-banner-card .img-box {
+    width: 120px;
+    padding-left: 20px;
+}
+
+.classify-banner-card .text-box {
+    width: calc(100% - 120px);
+}
+
+
+.classify-banner-card h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.btn.btn-pink-btn {
+    font-size: 14px;
+    padding: 5px 16px;
+}
+
+
+.classify-banner-card .img-box:before {
+    width: 80px;
+    height: 80px;
+    bottom: 10px;
+}
+
+
+/*****tabs ***********/
+
+.bg-gray.vechicle-tabs-white {
+    background: var(--background);
+}
+
+.vechicle-tabs-vechicle-sec.px-40 {
+    padding: 0;
+}
+
+.vechicle-tabs-sec .nav-tabs {
+    width: 96px;
+    padding: 0;
+    box-shadow: none;
+    background: rgb(246 246 246 / 33%);
+}
+
+.vechicle-tabs-sec .nav-tabs button {padding: 14px 10px;}
+
+.vechicle-tabs-sec .tab-content {
+    width: calc(100% - 96px);
+}
+
+.vechicle-tabs-sec .tabs-contant-sec.box-card {
+    box-shadow: none;
+}
+
+.vechicle-tabs-sec .nav-tabs button .icons-box {
+    flex-direction: column;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: .4px;
+}
+
+.vechicle-tabs-sec {
+    padding-top: 56px;
+}
+
+.vechicle-tabs-sec  .header-h h2 {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    width: 100%;
+    padding: 12px 20px;
+    margin: 0;
+}
+
+.vechicle-tabs-sec .card-tabs-item .img img {
+    width: 48px;
+    height: 48px;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+.vechicle-tabs-sec .card-tabs-item .text h6 {
+    margin: 8px 0 16px;
+}
+
+
+.events-create-sec .inner-events-create {
+    padding-right: 98px !important;
+}
+
+.events-create-sec .inner-events-create .btn-dropdown-box {
+    position: absolute;
+    right: 20px;
+}
+
+
+
+
+.review-modal-sec.filter-events-busses .border-bottom p {
+    font-size: 14px;
+}
+
+.filter-events-busses .bus-filter-list-item .bus-dep-ttl, .filter-events-busses .bus-sorting-options-list-item .d-block {
+    font-size: 14px;
+}
+
+.filter-add.w-800 .modal-dialog .appnav-sidebar {
+    width: 100px;
+}
+
+.modal-filter-range h6 {
+    font-size: 15px;
+}
+
+.text-bottom-filter {
+    font-size: 14px;
+}
+
+.details-yet-sec.classify-details-admin-box {
+    margin-top: -20px;
+}
+
+
+
+.property-dashboard-sec .details-icons-box {
+    width: calc(50% - 10px);
+    margin-bottom: 25px;
+}
+
+
+
+
+
+.profile-resume-details .mb-3:nth-child(3) .profile-details {
+    border-right: 1px solid #E7E7E7;
+}
+
+
+ .profile-resume-details .mb-3:nth-child(2) .profile-details, .profile-resume-details .mb-3:nth-child(4) .profile-details, .profile-resume-details .mb-3:nth-child(6) .profile-details {
+    border: none;
+}
+
+
+.profile-resume-details .profile-details h5 {
+    font-size: 17px;
+}
+
+.profile-resume-details .profile-details  p {
+    font-size: 14px;
+}
+
+
+
+}
+
+
+
+@media only screen and (max-width:440px){
+
+    .tabs-extra-link {
+        right: 7px;
+    }
+    
+    .vechicle-tabs-sec .tabs-contant-sec.box-card .col-4 {
+        width: 50%;
+    }
+
+    .social-share-modal ul li {
+        width: calc(33% - 6px);
+    }
+
+}
+
+
+
+
+
+

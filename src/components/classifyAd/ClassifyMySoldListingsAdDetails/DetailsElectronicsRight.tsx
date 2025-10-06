@@ -1,0 +1,102 @@
+import Link from 'next/link'
+import React from 'react'
+
+const DetailsElectronicsRight = () => {
+  return (
+    <div className='details-electronic-sec'>
+      <div className='top-details-electronic box-card p-16'>
+        <h2>Apple iPad Air 128 GB</h2>
+        <p>Selling my Red iPhone 5s in great condition. It comes with 16GB RAM and 128GB storage, offering smooth performance and plenty of space. The vibrant red color makes it stand out, and it's perfect as a backup phone or for everyday use. Battery is good, and the phone is well-maintained with no major damage. A solid, budget-friendly choice for Apple lovers. Message me for details or to check it out!</p>
+        <p  className='my-2' style={{ color: '#9866EE', }}>This ad will expire on 11/07/2025.</p>
+        <div className='specification-sec'>
+          <div className='row'>
+            <div className='col-md-12'>
+                <h2>Specifications</h2>
+            </div>
+            <div className='col-lg-4 col-md-6'>
+              <div className='specification-box mb-24'>
+                <h5>Electronics Category</h5>
+                <h6>Smartphone</h6>
+              </div>
+            </div>
+            <div className='col-lg-4 col-md-6'>
+              <div className='specification-box mb-24'>
+                <h5>RAM</h5>
+                <h6>8 GB</h6>
+              </div>
+            </div>
+            <div className='col-lg-4 col-md-6'>
+              <div className='specification-box mb-24'>
+                <h5>Storage</h5>
+                <h6>128 GB</h6>
+              </div>
+            </div>
+            <div className='col-lg-4 col-md-6'>
+              <div className='specification-box mb-24'>
+                <h5>Brand</h5>
+                <h6>Apple</h6>
+              </div>
+            </div>
+            <div className='col-lg-4 col-md-6'>
+              <div className='specification-box mb-24'>
+                <h5>Model</h5>
+                <h6>Iphone 5s</h6>
+              </div>
+            </div>
+            <div className='col-lg-4 col-md-6'>
+              <div className='specification-box mb-24'>
+                <h5>Warranty</h5>
+                <h6>Under Warranty</h6>
+              </div>
+            </div>
+            <div className='col-lg-4 col-md-6'>
+              <div className='specification-box mb-24'>
+                <h5>Condition</h5>
+                <h6>Like New</h6>
+              </div>
+            </div>
+            <div className='col-lg-4 col-md-6'>
+              <div className='specification-box mb-24'>
+                <h5>Listing Type</h5>
+                <h6>Sell</h6>
+              </div>
+            </div>
+            <div className='col-md-12'>
+              <Link href="" className='btn-show'>Show More</Link>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className='box-card address-box mt-4 p-16'>  
+        <div className='address-sec'>
+          <h2>Address</h2>
+          <div className='com-address d-flex align-items-center justify-content-between gap-2 flex-md-nowrap flex-wrap'>
+            <h4>12 Unity Close, Gwarinpa, Abuja, Nigeria Postal <br />code :- 900108</h4>
+            <Link href="" className='btn btn-border'>View on map</Link>
+          </div>
+        </div>
+      </div>
+
+      <div className='box-card address-box mt-4 p-16'>  
+        <div className='address-sec'>
+          <div className='paid-promotion d-flex align-items-center justify-content-between mb-2'>
+            <h2 className=',-0'>Paid Promotion</h2>
+          </div>
+          
+          <Link href="" className='btn btn-primary btn-dashed-border d-flex gap-2 align-items-center justify-content-center'>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 1.25C6.66498 1.25 5.35994 1.64588 4.2499 2.38758C3.13987 3.12928 2.27471 4.18349 1.76382 5.41689C1.25292 6.65029 1.11925 8.00749 1.3797 9.31686C1.64015 10.6262 2.28303 11.829 3.22703 12.773C4.17104 13.717 5.37377 14.3598 6.68314 14.6203C7.99252 14.8808 9.34971 14.7471 10.5831 14.2362C11.8165 13.7253 12.8707 12.8601 13.6124 11.7501C14.3541 10.6401 14.75 9.33502 14.75 8C14.748 6.2104 14.0362 4.49466 12.7708 3.22922C11.5053 1.96378 9.78961 1.25199 8 1.25ZM8 13.25C6.96165 13.25 5.94662 12.9421 5.08326 12.3652C4.2199 11.7883 3.547 10.9684 3.14964 10.0091C2.75228 9.04978 2.64831 7.99418 2.85088 6.97578C3.05345 5.95738 3.55347 5.02191 4.28769 4.28769C5.02192 3.55346 5.95738 3.05345 6.97578 2.85088C7.99418 2.6483 9.04978 2.75227 10.0091 3.14963C10.9684 3.54699 11.7883 4.2199 12.3652 5.08326C12.9421 5.94661 13.25 6.96165 13.25 8C13.2485 9.39193 12.6949 10.7264 11.7107 11.7107C10.7264 12.6949 9.39193 13.2485 8 13.25ZM11.25 8C11.25 8.19891 11.171 8.38968 11.0303 8.53033C10.8897 8.67098 10.6989 8.75 10.5 8.75H8.75V10.5C8.75 10.6989 8.67098 10.8897 8.53033 11.0303C8.38968 11.171 8.19892 11.25 8 11.25C7.80109 11.25 7.61032 11.171 7.46967 11.0303C7.32902 10.8897 7.25 10.6989 7.25 10.5V8.75H5.5C5.30109 8.75 5.11033 8.67098 4.96967 8.53033C4.82902 8.38968 4.75 8.19891 4.75 8C4.75 7.80109 4.82902 7.61032 4.96967 7.46967C5.11033 7.32902 5.30109 7.25 5.5 7.25H7.25V5.5C7.25 5.30109 7.32902 5.11032 7.46967 4.96967C7.61032 4.82902 7.80109 4.75 8 4.75C8.19892 4.75 8.38968 4.82902 8.53033 4.96967C8.67098 5.11032 8.75 5.30109 8.75 5.5V7.25H10.5C10.6989 7.25 10.8897 7.32902 11.0303 7.46967C11.171 7.61032 11.25 7.80109 11.25 8Z" fill="#78297F"/>
+            </svg>
+            Add Promotion
+          </Link>    
+        </div>
+      </div>
+
+
+      
+
+    </div>
+  )
+}
+
+export default DetailsElectronicsRight

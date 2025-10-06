@@ -1,0 +1,148 @@
+"use client";
+import React from 'react';
+import Image from "next/image";
+import MessageIcon from "../../../../public/images/message-add-icon.svg";
+import CalenderRequest from "../../../../public/images/request-calender.svg";
+import Link from 'next/link';
+
+const PolicyGuidelines = () => {
+    return (
+        <div>
+            <div className='sec-cancellationpolicy mb-24 sec-payment-cancel sec-staypolicy'>
+                <div className="block-header">
+                    <div className="d-flex align-items-center">
+                        <h2 className="heading02 m-0">Required for your trip</h2>
+                    </div>
+                </div>
+                <div className="required-text-block">
+                    <div className="row">
+                    <div className="col-lg-8">
+                        <p className='mb-0'>Help the host get to know you.</p>
+                        <p className='fw-normal mb-0'>Let them know a little about your trip and why their place stood out to you.</p>
+                    </div>
+                    <div className="col-lg-4 text-left mt-3 mt-lg-0 text-lg-end">
+                       <Link href="">
+                            <Image src={MessageIcon} alt="" />
+                            Message
+                        </Link>
+                    </div>
+                    </div>
+                </div>
+                <div className="divider"></div>
+                {/* Cancellation policy */}
+                <div className="block-header">
+                    <div className="d-flex align-items-center">
+                        <h2 className="heading02 m-0">Cancellation policy</h2>
+                    </div>
+                </div>
+                <div className='cancellation-policy-list'>
+                    <div className='cancellation-policy-item'>
+                        <div className='d-flex'>
+                            <div className='cancellation-icbox'>
+                                <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.49935 11.347V8.01367H9.16602M9.16602 11.347H9.83268M9.49935 6.34701V6.01367" stroke="#9C2A18" strokeLinecap="round" strokeLinejoin="round" />
+                                    <path d="M5.48634 7.18834C7.23834 3.73834 8.113 2.01367 9.49967 2.01367C10.8863 2.01367 11.7617 3.73834 13.513 7.18834L13.731 7.61767C15.1857 10.4843 15.9137 11.9177 15.2557 12.9657C14.5983 14.0137 12.9717 14.0137 9.71767 14.0137H9.28167C6.02834 14.0137 4.401 14.0137 3.74367 12.9657C3.08634 11.9177 3.81367 10.4843 5.26834 7.61767L5.48634 7.18834Z" stroke="#9C2A18" strokeLinecap="round" strokeLinejoin="round" />
+                                </svg>
+                            </div>
+                            <div className='flex-grow-1'>
+                                <h4 className='text-non-refundable'>This reservation is non-refundable.</h4>
+                                <p className='m-0'>100% of booking amount will be charged upon cancellation</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div className='cancellation-policy-item'>
+                        <div className='d-flex align-item-center'>
+                            <div className='cancellation-icbox'>
+                                <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#clip0_3566_25370)">
+                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M5.00065 6.21632V5.34766C5.00065 4.15418 5.47476 3.00959 6.31867 2.16568C7.16258 1.32176 8.30718 0.847656 9.50065 0.847656C10.6941 0.847656 11.8387 1.32176 12.6826 2.16568C13.5265 3.00959 14.0007 4.15418 14.0007 5.34766V6.21632C14.1518 6.22655 14.2944 6.24077 14.4287 6.25899C15.0287 6.33899 15.534 6.51232 15.9353 6.91299C16.3367 7.31432 16.5087 7.81966 16.59 8.41966C16.6673 8.99766 16.6673 9.73299 16.6673 10.6443V10.7177C16.6673 11.629 16.6673 12.3643 16.59 12.9423C16.5087 13.5423 16.3367 14.0477 15.9353 14.449C15.534 14.8503 15.0287 15.0223 14.4287 15.1037C13.8507 15.181 13.1153 15.181 12.204 15.181H6.79732C5.88598 15.181 5.15065 15.181 4.57265 15.1037C3.97265 15.0223 3.46732 14.8503 3.06598 14.449C2.66465 14.0477 2.49265 13.5423 2.41198 12.9423C2.33398 12.3643 2.33398 11.629 2.33398 10.7177V10.6443C2.33398 9.73299 2.33398 8.99766 2.41198 8.41966C2.49198 7.81966 2.66532 7.31432 3.06598 6.91299C3.46732 6.51166 3.97265 6.33966 4.57265 6.25899C4.70643 6.24077 4.8491 6.22655 5.00065 6.21632ZM6.00065 5.34766C6.00065 4.4194 6.3694 3.52916 7.02578 2.87278C7.68215 2.21641 8.57239 1.84766 9.50065 1.84766C10.4289 1.84766 11.3191 2.21641 11.9755 2.87278C12.6319 3.52916 13.0007 4.4194 13.0007 5.34766V6.18299C12.7518 6.18121 12.4862 6.18054 12.204 6.18099H6.79732C6.51554 6.18099 6.24998 6.18166 6.00065 6.18299V5.34766ZM3.77332 7.62032C3.95798 7.43566 4.21665 7.31566 4.70665 7.24966C5.20932 7.18232 5.87732 7.18099 6.83398 7.18099H12.1673C13.124 7.18099 13.7913 7.18232 14.2953 7.24966C14.7846 7.31566 15.0433 7.43632 15.228 7.62032C15.4127 7.80499 15.5326 8.06366 15.5986 8.55366C15.666 9.05699 15.6673 9.72432 15.6673 10.681C15.6673 11.6377 15.666 12.305 15.5986 12.809C15.5326 13.2983 15.412 13.557 15.228 13.7417C15.0433 13.9263 14.7846 14.0463 14.2947 14.1123C13.7913 14.1797 13.124 14.181 12.1673 14.181H6.83398C5.87732 14.181 5.20932 14.1797 4.70598 14.1123C4.21665 14.0463 3.95798 13.9257 3.77332 13.7417C3.58865 13.557 3.46865 13.2983 3.40265 12.8083C3.33532 12.305 3.33398 11.6377 3.33398 10.681C3.33398 9.72432 3.33532 9.05632 3.40265 8.55299C3.46865 8.06366 3.58932 7.80499 3.77332 7.62032Z" fill="#6D6D6D" />
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_3566_25370">
+                                            <rect width="16" height="16" fill="white" transform="translate(0.5 0.0136719)" />
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+
+                            </div>
+                            <div className='flex-grow-1'>
+                                <p className='m-0'>Free cancellation was available til 18 January , 9:00 am</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {/* Cancellation policy Ends */}
+                <div className="divider"></div>
+
+                {/* Stay Policies */}
+                <div className="block-header">
+                    <div className="d-flex align-items-center">
+                        <h2 className="heading02 m-0">Stay policies</h2>
+                    </div>
+                </div>
+                <div className="d-flex align-items-center mb-3">
+                    <div className="col-xl-2 col-md-3 col-sm-3 ">
+                        <div className="check-time-box">
+                            <span className='d-block'>Check-in</span>
+                            <span className='fw-bold'>12:00 pM</span>
+                        </div>
+                    </div>
+                    <div className="col-divider"></div>
+                    <div className="col-xl-2 col-md-3 col-sm-3 ">
+                        <div className="check-time-box">
+                            <span className='d-block'>Check-out</span>
+                            <span className='fw-bold'>11:00 AM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <ul className='staypolicy-info'>
+                    <li className='policy-points'>
+                        <span>Couples are welcome</span>
+                    </li>
+                    <li className='policy-points'>
+                        <span>Guests can check in using any local or outstation ID proof</span>
+                    </li>
+                </ul>
+                {/* Stay Policies Ends */}
+
+
+                {/* Stay guidelines */}
+                <div className="block-header">
+                    <div className="d-flex align-items-center">
+                        <h2 className="heading02 m-0">Stay Guidelines</h2>
+                    </div>
+                </div>
+                <div className="guidelines-block">
+                    <p>Great stays start with thoughtful guests—here are a few gentle reminders to keep in mind</p>
+                    <Link href="" className='btn-viewguest'>View Guest Policy</Link>
+                </div>
+                {/* Stay guidelines Ends */}
+
+                <div className="divider"></div>
+                {/* reservation request */}
+                <div className="sec-reservation-request">
+                    <div className="d-flex align-items-center">
+                        <div className="left-sec">
+                            <Image src={CalenderRequest} alt='' />
+                        </div>
+                        <div className="right-sec">
+                            <p className='mb-0 px-lg-4 px-3'>Your reservation request has been sent. It will only be confirmed once the Host accepts it within 24 hours. You won’t be charged unless they do.</p>
+                        </div>
+                    </div>
+                </div>
+                {/* reservation request Ends */}
+                <div className="divider"></div>
+                {/* Agree terms */}
+                <div className="sec-privacy-terms">
+                    <p>By selecting the button below, I agree to the <span>Host's House Rules, Stay guidelines  rules for guests, Squch Stay Rebooking and Refund Policy, Pay Less Upfront Terms</span> and that Squch Stay can <span>charge my payment method</span> if I’m responsible for damage. I agree to pay the total amount shown if the Host accepts my booking request.</p>
+                    <p>I also agree to the <Link href="">updated Terms of Service</Link>,<Link href=""> Payments Terms of Service</Link> and I acknowledge the <Link href="">Privacy Policy</Link>.</p>
+                </div>
+                {/* Agree terms Ends */}
+            </div>
+        </div>
+
+    )
+}
+
+export default PolicyGuidelines

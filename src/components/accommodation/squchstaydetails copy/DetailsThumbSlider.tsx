@@ -1,0 +1,132 @@
+"use client";
+import React from 'react'
+import Image from "next/image";
+import Link from 'next/link';
+
+import { useState, useRef } from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation, Thumbs, Pagination } from "swiper/modules";
+
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/thumbs";
+import "swiper/css/pagination"; 
+
+import ImagesThumbFull1 from "../../../../public/images/detail-thumb-1.jpg";
+
+import ImagesThumbSmall1 from "../../../../public/images/thumb-small-img-1.png";
+import ImagesThumbSmall2 from "../../../../public/images/thumb-small-img-2.png";
+import ImagesThumbSmall3 from "../../../../public/images/thumb-small-img-3.png";
+import ImagesThumbSmall4 from "../../../../public/images/thumb-small-img-4.png";
+import ImagesThumbSmall5 from "../../../../public/images/thumb-small-img-5.png";
+import SquchStayGallery from './SquchStayGallery';
+
+
+
+const DetailsThumbSlider = () => {
+    const [thumbsSwiper, setThumbsSwiper] = useState(null);
+    const mainSwiperRef = useRef(null);
+    const [showGallery, setShowGallery] = useState(false);
+
+    return (
+        <div className='thumbslider-main'>
+            <div className='top-slider'>
+            <Swiper
+                ref={mainSwiperRef}
+                modules={[Navigation, Thumbs, Pagination]}
+                spaceBetween={10}
+                slidesPerView={1}
+                // navigation
+                // pagination={{ clickable: true }}
+                thumbs={{ swiper: thumbsSwiper }}
+                loop={true}
+            >
+                <SwiperSlide>
+                    <div className='thumb-full'>
+                        <Image src={ImagesThumbFull1}  className='w-100' alt='' />
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className='thumb-full'>
+                        <Image src={ImagesThumbFull1}  className='w-100' alt='' />
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className='thumb-full'>
+                        <Image src={ImagesThumbFull1}  className='w-100' alt='' />
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className='thumb-full'>
+                        <Image src={ImagesThumbFull1}  className='w-100' alt='' />
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className='thumb-full'>
+                        <Image src={ImagesThumbFull1}  className='w-100' alt='' />
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className='thumb-full'>
+                        <Image src={ImagesThumbFull1}  className='w-100' alt='' />
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className='thumb-full'>
+                        <Image src={ImagesThumbFull1}  className='w-100' alt='' />
+                    </div>
+                </SwiperSlide>
+            </Swiper>
+            </div>
+        <div className='bottom-slider'>
+            <Swiper
+                onSwiper={setThumbsSwiper}
+                modules={[Thumbs]}
+                spaceBetween={10}
+                slidesPerView={5}
+                watchSlidesProgress
+                breakpoints={{
+                    300: { slidesPerView: 3,},
+                    767: { slidesPerView: 3 },
+                    1024: { slidesPerView: 5 },
+                }}
+            >
+                <SwiperSlide>
+                    <div className='thumbsmall' onClick={() => setShowGallery(true)}>
+                        <Image src={ImagesThumbSmall1} layout='intrinsic' className='w-100' alt='' />
+                        <p>Outdoor</p>
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className='thumbsmall' onClick={() => setShowGallery(true)}>
+                        <Image src={ImagesThumbSmall2} layout='intrinsic' className='w-100' alt='' />
+                        <p>Lobby</p>
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className='thumbsmall' onClick={() => setShowGallery(true)}>
+                        <Image src={ImagesThumbSmall3} layout='intrinsic' className='w-100' alt='' />
+                        <p>Room</p>
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className='thumbsmall' onClick={() => setShowGallery(true)}>
+                        <Image src={ImagesThumbSmall4} layout='intrinsic' className='w-100' alt='' />
+                        <p>Bathroom</p>
+                    </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                    <div className='thumbsmall' onClick={() => setShowGallery(true)}>
+                        <Image src={ImagesThumbSmall5} layout='intrinsic' className='w-100' alt='' />
+                        <p>Pool</p>
+                    </div>
+                </SwiperSlide>
+            </Swiper>
+            </div>
+
+            <SquchStayGallery show={showGallery} handleClose={() => setShowGallery(false)} />
+        </div>
+    )
+}
+
+export default DetailsThumbSlider

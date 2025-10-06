@@ -1,0 +1,58 @@
+'use client';
+import React, { useRef, useState } from 'react';
+import Modal from 'react-bootstrap/Modal';
+import Button from 'react-bootstrap/Button';
+import Image from 'next/image';
+import CloseModal from "../../../../public/images/close-modal.png";
+import { Form } from 'react-bootstrap';
+
+const TenantRescheduleAVisitModal = ({ show, onClose }: any) => {
+
+
+  return (
+    <Modal
+       show={show}
+            onHide={onClose}
+      centered
+      keyboard={true}
+      className="host-profile-modal w-500 common-modal-sec modal-small-box pt-4"
+    >
+      <Modal.Header className="border-0">
+        <Button variant="close-btn" className=' border-0' onClick={onClose}>
+          <Image src={CloseModal} alt="Close" />
+        </Button>
+      </Modal.Header>
+      <Modal.Body className="common-modal-body p-0 text-left">
+        <div className="modal-box-from">
+          <div className="modal-block-header mb-0 pb-2 border-bottom p-4">
+            <h2 className="modal-title text-start text-capitalize">
+              Reject Settlement
+            </h2>
+          </div>
+          <div className="form-box-modal p-4">
+            <p>Are you sure you want to reject this settlement ?</p>
+            
+            <div className="form-group mt-3">
+              <p className="mb-1">Message (If any)</p>
+              <Form>
+                <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                  <Form.Control as="textarea" rows={4} placeholder="Message" />
+                </Form.Group>
+              </Form>
+            </div>
+          </div>
+        </div>
+      </Modal.Body>
+      <Modal.Footer className="footer-step-form p-4 pt-0 pb-3 modal-footer-box d-flex align-items-center gap-2 pt-1 justify-content-md-end justify-content-center mt-0">
+        <Button variant="light" className='btn btn-grey' onClick={onClose}>
+          Cancel
+        </Button>
+        <Button variant="danger" className="btn btn-primary">
+          Submit
+        </Button>
+      </Modal.Footer>
+    </Modal>
+  )
+}
+
+export default TenantRescheduleAVisitModal
